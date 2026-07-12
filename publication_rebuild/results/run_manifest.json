@@ -1,0 +1,25 @@
+{
+  "timestamp_note": "Run date is intentionally not used as a random seed.",
+  "master_seed": 20260711,
+  "component_seeds": {
+    "null_calibration": 2026071101,
+    "power": 2026071102,
+    "benchmark": 2026071103,
+    "equivalence": 2026071104,
+    "runtime": 2026071105
+  },
+  "python": "3.12.13",
+  "platform": "Linux-6.12.47-x86_64-with-glibc2.39",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "arguments": {
+    "mode": "full",
+    "null_reps": 1000,
+    "power_reps": 600,
+    "benchmark_settings": 20,
+    "benchmark_draws": 500000,
+    "runtime_repeats": 7
+  }
+}
